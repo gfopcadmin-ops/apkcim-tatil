@@ -1,2 +1,22 @@
-# apkcim-tatil
+# Resmî Tatiller 2026–2027 — APKCIM
+
 Resmî Tatiller — Türkiye'nin 2026 ve 2027 resmî tatil günleri (14 tam gün + arife yarım günleri), haftanın günüyle birlikte; yaklaşan tatile kalan gün sayısı. Çevrimdışı, reklamsız. APKCIM (com.apkcim.tatil)
+
+- **Sürüm:** 1.0.0 (versionCode 1)
+- **Paket:** `com.apkcim.tatil`
+- **En düşük Android:** 7.0 (API 24) · hedef Android 15 (API 35)
+- **Lisans:** MIT
+- **Web:** https://apkcim.com/apk/resmi-tatiller/
+
+## Kurulum
+1. **Releases** bölümünden `apkcim-tatil-1.0.0.apk` dosyasını indirin.
+2. Android, bilinmeyen kaynaklardan yükleme için tarayıcı ya da dosya yöneticisine izin istediğinde onaylayın.
+3. Uygulamayı açın. Hesap, kayıt ya da internet bağlantısı gerekmez.
+
+## Gizlilik
+Uygulama tehlikeli izin istemez, reklam içermez, üçüncü taraf SDK kullanmaz ve veri toplamaz. Tüm hesaplamalar cihazda yapılır.
+
+## Kaynaktan derleme
+Proje yalnızca Android çerçeve API'lerini kullanır (AndroidX yok). `javac` + `d8` + `aapt2` (build-tools 35) ile derlenir ya da `src/` ve `res/` standart bir Android projesine (minSdk 24) eklenir.
+
+**APKCIM** ekibi tarafından geliştirildi — hafif, ücretsiz, çevrimdışı ve açık kaynak uygulamalar.
